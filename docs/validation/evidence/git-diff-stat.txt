@@ -1,0 +1,61 @@
+Command: git -c core.whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol diff --no-index --stat work/i01-baseline-tree-3 work/final-implementation-tree
+Return code: 1
+ .../final-implementation-tree/.gitignore           |  17 ++
+ .../README.md                                      |  43 ++++
+ .../conventions/RESEARCH_CONVENTIONS.md            |  27 +++
+ .../docs/tool-interface.md                         |  34 +++
+ .../docs/validation/acceptance-criteria.md         |  52 +++++
+ .../docs/validation/evidence/git-diff-check.txt    |   2 +
+ .../docs/validation/evidence/git-diff-stat.txt     |  59 ++++++
+ .../docs/validation/evidence/git-status.txt        |   3 +
+ .../docs/validation/evidence/i01-integrity.json    |  25 +++
+ .../docs/validation/evidence/tool-smoke/README.md  |   7 +
+ .../validation/evidence/tool-smoke/execution.json  | 104 ++++++++++
+ .../evidence/tool-smoke/experiments/results.csv    |   3 +
+ .../experiments/runs/smoke-failure/fixture.txt     |   1 +
+ .../runs/smoke-failure/input-config.snapshot       |  20 ++
+ .../experiments/runs/smoke-failure/metrics.json    |   1 +
+ .../runs/smoke-failure/resolved-config.json        |   1 +
+ .../experiments/runs/smoke-failure/run.yaml        |  97 +++++++++
+ .../experiments/runs/smoke-failure/started.json    |  77 +++++++
+ .../experiments/runs/smoke-failure/stderr.log      |   0
+ .../experiments/runs/smoke-failure/stdout.log      |   1 +
+ .../experiments/runs/smoke-success/fixture.txt     |   1 +
+ .../runs/smoke-success/input-config.snapshot       |  20 ++
+ .../experiments/runs/smoke-success/metrics.json    |   1 +
+ .../runs/smoke-success/resolved-config.json        |   1 +
+ .../experiments/runs/smoke-success/run.yaml        |  96 +++++++++
+ .../experiments/runs/smoke-success/started.json    |  76 +++++++
+ .../experiments/runs/smoke-success/stderr.log      |   0
+ .../experiments/runs/smoke-success/stdout.log      |   1 +
+ .../docs/validation/evidence/unittest.log          |  26 +++
+ .../docs/validation/evidence/workspace-audit.json  |  14 ++
+ .../docs/validation/implementation-report.md       |  79 +++++++
+ .../docs/validation/validation-scenarios.md        |  52 +++++
+ .../examples/experimental-project/.agent/STATE.md  |  14 ++
+ .../examples/experimental-project/.gitignore       |  17 ++
+ .../examples/experimental-project/AGENTS.md        |  10 +
+ .../examples/experimental-project/README.md        |  19 ++
+ .../examples/experimental-project/RESEARCH.md      |  51 +++++
+ .../experimental-project/configs/evaluation.json   |  20 ++
+ .../experimental-project/research/HISTORY.md       |   9 +
+ .../research/notes/complementarity.md              |   9 +
+ .../research/notes/fictional-observations.json     |   7 +
+ .../research/tracks/T02-state-coverage.md          |   9 +
+ .../experimental-project/scripts/toy_experiment.py |  20 ++
+ .../examples/minimal-project/.gitignore            |  17 ++
+ .../examples/minimal-project/AGENTS.md             |   6 +
+ .../examples/minimal-project/README.md             |   5 +
+ .../examples/minimal-project/RESEARCH.md           |  23 +++
+ .../final-implementation-tree/templates/.gitignore |  17 ++
+ .../final-implementation-tree/templates/AGENTS.md  |  15 ++
+ .../final-implementation-tree/templates/README.md  |   7 +
+ .../templates/RESEARCH.md                          |  24 +++
+ .../final-implementation-tree/templates/STATE.md   |  14 ++
+ .../final-implementation-tree/templates/run.yaml   |  57 +++++
+ .../tests/test_collect_results.py                  | 151 ++++++++++++++
+ .../tests/test_integration.py                      |  74 +++++++
+ .../tests/test_record_run.py                       | 147 +++++++++++++
+ .../tools/collect_results.py                       | 216 +++++++++++++++++++
+ .../final-implementation-tree/tools/record_run.py  | 230 +++++++++++++++++++++
+ 58 files changed, 2129 insertions(+)

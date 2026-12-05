@@ -1,0 +1,26 @@
+test_duplicate_ids_all_preserved_and_no_source_writes (test_collect_results.CollectResultsTests.test_duplicate_ids_all_preserved_and_no_source_writes) ... ok
+test_filter_preserves_failed_default_and_diagnoses_excluded (test_collect_results.CollectResultsTests.test_filter_preserves_failed_default_and_diagnoses_excluded) ... ok
+test_help_and_template_unknowns (test_collect_results.CollectResultsTests.test_help_and_template_unknowns) ... ok
+test_invalid_timestamps_and_stale_running_are_reported (test_collect_results.CollectResultsTests.test_invalid_timestamps_and_stale_running_are_reported) ... ok
+test_malformed_records_and_types_do_not_crash (test_collect_results.CollectResultsTests.test_malformed_records_and_types_do_not_crash) ... ok
+test_nan_duplicate_keys_and_hash_mismatch (test_collect_results.CollectResultsTests.test_nan_duplicate_keys_and_hash_mismatch) ... ok
+test_no_runs_reports_header_only (test_collect_results.CollectResultsTests.test_no_runs_reports_header_only) ... ok
+test_output_cannot_overwrite_raw_or_external_sources (test_collect_results.CollectResultsTests.test_output_cannot_overwrite_raw_or_external_sources) ... ok
+test_relative_reference_survives_move (test_collect_results.CollectResultsTests.test_relative_reference_survives_move) ... ok
+test_zero_missing_invalid_and_failure_status (test_collect_results.CollectResultsTests.test_zero_missing_invalid_and_failure_status) ... ok
+test_authorized_fixture_refactor_preserves_execution_and_source (test_integration.IntegrationTests.test_authorized_fixture_refactor_preserves_execution_and_source) ... ok
+test_new_project_and_noninvasive_adoption (test_integration.IntegrationTests.test_new_project_and_noninvasive_adoption) ... ok
+test_success_failure_and_rebuild_in_isolated_project (test_integration.IntegrationTests.test_success_failure_and_rebuild_in_isolated_project) ... ok
+test_concurrent_default_and_explicit_ids (test_record_run.RecordRunTests.test_concurrent_default_and_explicit_ids) ... ok
+test_duplicate_id_never_overwrites (test_record_run.RecordRunTests.test_duplicate_id_never_overwrites) ... ok
+test_failure_and_launch_failure_are_recorded (test_record_run.RecordRunTests.test_failure_and_launch_failure_are_recorded) ... ok
+test_git_clean_dirty_and_non_git (test_record_run.RecordRunTests.test_git_clean_dirty_and_non_git) ... ok
+test_help_and_invalid_usage (test_record_run.RecordRunTests.test_help_and_invalid_usage) ... ok
+test_signals_are_visible (test_record_run.RecordRunTests.test_signals_are_visible) ... ok
+test_success_literal_argv_config_and_environment (test_record_run.RecordRunTests.test_success_literal_argv_config_and_environment) ... ok
+test_uncatchable_wrapper_kill_leaves_last_known_state (test_record_run.RecordRunTests.test_uncatchable_wrapper_kill_leaves_last_known_state) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 2.017s
+
+OK

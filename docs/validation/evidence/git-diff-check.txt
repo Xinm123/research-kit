@@ -1,0 +1,2 @@
+Command: git -c core.whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol diff --no-index --check work/i01-baseline-tree-3 work/final-implementation-tree
+Return code: 1

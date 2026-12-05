@@ -1,0 +1,1 @@
+Isolated baseline vs actual Kit; no-index exit=1

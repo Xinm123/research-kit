@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-12-04T05:07:30.879852+00:00",
+  "markdown_files": 38,
+  "relative_links": 251,
+  "anchor_links": 90,
+  "code_blocks": 7,
+  "errors": [],
+  "minimal_project_exactly_four_files": true,
+  "examples_have_no_run_pollution": true,
+  "smoke_metrics_hashes_match": true,
+  "python_compile": "passed",
+  "help_commands": "passed",
+  "external_web_links": "not checked"
+}

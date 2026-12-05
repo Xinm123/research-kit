@@ -1,0 +1,7 @@
+{
+  "data_kind": "fictional_architecture_walkthrough_not_experiment",
+  "constructed_cases": 10,
+  "T01_constraint_retrieved": 6,
+  "T02_constraint_retrieved": 8,
+  "T02_retrieved_but_wrong": 2
+}

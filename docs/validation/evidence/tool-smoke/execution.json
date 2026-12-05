@@ -1,0 +1,104 @@
+{
+  "data_kind": "real_tool_execution_test_NOT_scientific_evidence",
+  "tested_at": "2026-12-04T05:05:04.324138+00:00",
+  "python": "3.15.0 (main, Oct  9 2026, 11:16:41) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "platform": "Darwin-25.2.0-arm64-arm-64bit-Mach-O",
+  "commands": [
+    {
+      "argv": [
+        "/redacted/python3",
+        "/redacted/kit/tools/record_run.py",
+        "--project",
+        "/redacted/project",
+        "--run-id",
+        "smoke-success",
+        "--purpose",
+        "actual tool acceptance fixture, not scientific experiment",
+        "--config",
+        "configs/evaluation.json",
+        "--artifact",
+        "fixture.txt",
+        "--",
+        "/redacted/python3",
+        "scripts/toy_experiment.py",
+        "--label",
+        "literal $HOME; no expansion"
+      ],
+      "returncode": 0,
+      "expected_returncode": 0,
+      "stdout": "/redacted/project/experiments/runs/smoke-success\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/redacted/python3",
+        "/redacted/kit/tools/record_run.py",
+        "--project",
+        "/redacted/project",
+        "--run-id",
+        "smoke-failure",
+        "--purpose",
+        "actual tool acceptance fixture, not scientific experiment",
+        "--config",
+        "configs/evaluation.json",
+        "--artifact",
+        "fixture.txt",
+        "--",
+        "/redacted/python3",
+        "scripts/toy_experiment.py",
+        "--label",
+        "literal $HOME; no expansion",
+        "--fail"
+      ],
+      "returncode": 7,
+      "expected_returncode": 7,
+      "stdout": "/redacted/project/experiments/runs/smoke-failure\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/redacted/python3",
+        "/redacted/kit/tools/collect_results.py",
+        "--project",
+        "/redacted/project",
+        "--metric",
+        "fixture_count",
+        "--metric",
+        "fixture_sum"
+      ],
+      "returncode": 0,
+      "expected_returncode": 0,
+      "stdout": "/redacted/project/experiments/results.csv\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "/redacted/python3",
+        "/redacted/kit/tools/collect_results.py",
+        "--project",
+        "/redacted/project",
+        "--metric",
+        "fixture_count",
+        "--metric",
+        "fixture_sum"
+      ],
+      "returncode": 0,
+      "expected_returncode": 0,
+      "stdout": "/redacted/project/experiments/results.csv\n",
+      "stderr": ""
+    }
+  ],
+  "checks": {
+    "raw_records_unchanged": true,
+    "csv_rebuild_byte_identical": true,
+    "success_and_failure_visible": true,
+    "evidence_validity_independent": true
+  },
+  "temporary_project": "/redacted/project",
+  "temporary_project_removed_after_test": true,
+  "source_files": {
+    "tools/record_run.py": "819a2f5f5db21869faa2716c0374502cbdbacb5a4236a471be56ccd516ef4c4d",
+    "tools/collect_results.py": "b83d2e6c6051d2e05c1495ba375794060a2295bb2e4867c7ccee267c9253b99e",
+    "examples/experimental-project/scripts/toy_experiment.py": "f0ad3db51d52ea64b3443a8a515b5f8736edf3a767b05fdef78c1aa9c02a1498"
+  }
+}

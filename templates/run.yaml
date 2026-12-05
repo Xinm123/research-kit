@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "run_id": "MANUAL-REPLACE-WITH-UNIQUE-ID",
+  "purpose": "Reference only: replace with actual purpose; nulls mean unknown",
+  "context": {
+    "track": null,
+    "mission": null,
+    "milestone": null
+  },
+  "command": [],
+  "project": null,
+  "run_dir": null,
+  "execution": {
+    "status": "unknown",
+    "started_at": null,
+    "ended_at": null,
+    "exit_code": null,
+    "signal": null,
+    "duration_seconds": null,
+    "error": null
+  },
+  "git": {
+    "revision": null,
+    "dirty": null,
+    "code_recoverable_from_commit": false
+  },
+  "code_ref": {
+    "value": null,
+    "verified": false
+  },
+  "config": {
+    "input": null,
+    "resolved": null,
+    "resolved_source": null
+  },
+  "environment": {
+    "python": null,
+    "os": null,
+    "packages": null
+  },
+  "resources": {
+    "consumed": null
+  },
+  "metrics": {
+    "path": "metrics.json",
+    "available": false,
+    "sha256": null
+  },
+  "artifacts": [],
+  "validation": {
+    "evidence_validity": "unreviewed",
+    "scientific_outcome": null
+  },
+  "limitations": [
+    "Template, not evidence; never fabricate missing execution facts."
+  ]
+}

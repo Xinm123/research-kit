@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "kit_root": "/redacted/kit",
+  "markdown_files": 42,
+  "local_links_and_anchors": 300,
+  "entrypoints": {
+    "adopt-and-refactor-project.md": {
+      "words": 1180,
+      "sha256": "41498e5a4e851bf3b11318a0d320714e73c0dfd24ae94c801d956f5b10887b76",
+      "absolute_machine_path": false,
+      "contains_non_ascii_letters": false
+    },
+    "initialize-research-project.md": {
+      "words": 1039,
+      "sha256": "33cfa5fc1582b4812647415bf4bfae76c69a168098a98fa9b0340537be5df044",
+      "absolute_machine_path": false,
+      "contains_non_ascii_letters": false
+    },
+    "optimize-research-kit.md": {
+      "words": 916,
+      "sha256": "306eae867eef0a9d257fcf5cc85c84e6ca6640a8342f4d02bbb8d4c974c05867",
+      "absolute_machine_path": false,
+      "contains_non_ascii_letters": false
+    }
+  },
+  "existing_files": 78,
+  "existing_modified": [
+    "README.md",
+    "docs/design/COVERAGE.md",
+    "docs/design/DESIGN.md",
+    "docs/design/SOURCES.md",
+    "docs/design/specifications/10-research-kit.md",
+    "docs/validation/acceptance-criteria.md",
+    "docs/validation/validation-scenarios.md"
+  ],
+  "existing_unchanged": 71,
+  "deleted": [],
+  "added_at_check": [
+    "docs/validation/entrypoints-integration-report.md",
+    "docs/validation/evidence/entrypoints/diff-check.txt",
+    "docs/validation/evidence/entrypoints/existing-file-hashes.json",
+    "docs/validation/evidence/entrypoints/git-status-before.txt",
+    "docs/validation/evidence/entrypoints/git-status.txt",
+    "docs/validation/evidence/entrypoints/static-checks.json",
+    "entrypoints/adopt-and-refactor-project.md",
+    "entrypoints/initialize-research-project.md",
+    "entrypoints/optimize-research-kit.md"
+  ],
+  "protected_files_sha256_equal": true,
+  "git_status_exit": 128,
+  "git_diff_no_index_check_exit": 1,
+  "git_diff_whitespace_output_empty": true,
+  "fresh_agent_conversations": "NOT RUN",
+  "cross_session_conversations": "NOT RUN",
+  "tool_tests_this_change": "NOT RUN: documentation-only; tool/test bytes unchanged",
+  "external_urls": "NOT CHECKED",
+  "errors": []
+}

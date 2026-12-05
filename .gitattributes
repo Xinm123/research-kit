@@ -1,0 +1,3 @@
+# Keep historical evidence byte-stable across platforms, including CSV CRLF.
+docs/validation/evidence/** -text
+*.csv whitespace=cr-at-eol

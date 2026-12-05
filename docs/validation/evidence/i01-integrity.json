@@ -1,0 +1,25 @@
+{
+  "original_files": 18,
+  "design_files_byte_identical": 17,
+  "root_readme_original_retained_as_exact_suffix": true,
+  "original_sha256": {
+    "README.md": "ca0144305a3529760e45e84ee7a8134736f2ef23d3c3aa5dcd70ca960ba66a5d",
+    "docs/design/PRINCIPLES.md": "65e2d22164df979803dbec875a111712b1a77abdbe4e8bc280ba03db7f9b7d5a",
+    "docs/design/SOURCES.md": "b092c24311629d2b69d89f220a15fe605e5d5e2145d7a11ea31871e2c2f914ad",
+    "docs/design/COVERAGE.md": "23f467b64b9724b51cccda061f21f5c6359e9ff9344e2fffb3ecb82c69655d40",
+    "docs/design/DESIGN.md": "38d69e1c379bdca348136bd4b1ac38f9aff25f9d4e09f6ad388edad744230a86",
+    "docs/design/REVIEW.md": "9e8a867ce3b428ac50276b002ed0c30419c6c9330e65f10033c5a45d3d5a033c",
+    "docs/design/CONSOLIDATION.md": "f752b3880623f193f73f0d9b0a2769f10cb84718b7a90d6ff4ee463ec194184a",
+    "docs/design/specifications/05-evidence-and-experiments.md": "c692cb1f0b4ec2940687f1bc663fad831375820003934d374fd4c1e7ffd0be45",
+    "docs/design/specifications/04-research-memory.md": "cd94da896259d771b3db44e4d81af2df97058a8be109ccc61ad81dcbc83063e6",
+    "docs/design/specifications/03-research-roadmap.md": "bf42826519862ad48e2b0c0658cf1b2445d154a419e59850148f52cbc5decc49",
+    "docs/design/specifications/10-research-kit.md": "c45e4cf441e13d6eb1ee08d1b265d43605f0e479ccefd4c29407734c6b01eb92",
+    "docs/design/specifications/11-integration-and-validation.md": "ea78efda1f6acddae519c1f26114da3d1ac4c8f53b66747bfc69dbd32f5fa1b1",
+    "docs/design/specifications/08-handoff-and-resume.md": "bc8194429b02148b0246c36cae1bf0e259b7a1d08ed5273f5fa2a063c53a7f9c",
+    "docs/design/specifications/07-autoresearch-and-hitl.md": "196784fc959874c8be765f5bbfc5b4c0e19ddf6e15d6e7f8a5713d021b77809d",
+    "docs/design/specifications/09-project-structure.md": "15e5e3ecbc99471d5044729ccfd86b47c08ca803da43020aec937786233495d9",
+    "docs/design/specifications/02-mainline-and-branches.md": "e85d8c08e6bfbd435855a589b9d270af37cc152b050fe67e47f4d0c36c044b26",
+    "docs/design/specifications/01-human-interface.md": "3e143c09d88a520b3254804779e49a9867a52345fe0cbfe03f6219f741562a94",
+    "docs/design/specifications/06-agent-interface.md": "93771f967749bedd177376032d97b31bb4dd558320337d3c542fe09ceb64580b"
+  }
+}

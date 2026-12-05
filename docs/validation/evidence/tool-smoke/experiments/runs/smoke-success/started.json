@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "run_id": "smoke-success",
+  "purpose": "actual tool acceptance fixture, not scientific experiment",
+  "context": {
+    "track": null,
+    "mission": null,
+    "milestone": null
+  },
+  "command": [
+    "/redacted/python3",
+    "scripts/toy_experiment.py",
+    "--label",
+    "literal $HOME; no expansion"
+  ],
+  "project": "/redacted/project",
+  "run_dir": "/redacted/project/experiments/runs/smoke-success",
+  "execution": {
+    "status": "running",
+    "started_at": "2026-12-04T05:05:04.377607+00:00",
+    "ended_at": null,
+    "exit_code": null,
+    "signal": null,
+    "duration_seconds": null,
+    "error": null
+  },
+  "git": {
+    "revision": null,
+    "dirty": null,
+    "code_recoverable_from_commit": false,
+    "limitation": "Git unavailable, no commit, or not a repository; code provenance incomplete."
+  },
+  "code_ref": {
+    "value": null,
+    "verified": false
+  },
+  "config": {
+    "input": {
+      "path": "input-config.snapshot",
+      "available": true,
+      "sha256": "562ba218cde6a1423671e1a86b9ee25bfeead8f7eebf6aaff9f3a08e4817aec7",
+      "source": "/redacted/project/configs/evaluation.json"
+    },
+    "resolved": null,
+    "resolved_source": "child export resolved-config.json; not independently verified"
+  },
+  "environment": {
+    "python": "3.15.0",
+    "os": "Darwin",
+    "os_release": "25.2.0",
+    "machine": "arm64",
+    "cpu_count": 10,
+    "packages": null,
+    "hardware_accelerator": null
+  },
+  "recorder": {
+    "path": "/redacted/kit/tools/record_run.py",
+    "available": true,
+    "sha256": "819a2f5f5db21869faa2716c0374502cbdbacb5a4236a471be56ccd516ef4c4d"
+  },
+  "resources": {
+    "consumed": null,
+    "note": "No GPU/API/billing measurement or budget enforcement"
+  },
+  "metrics": null,
+  "artifacts": [],
+  "validation": {
+    "evidence_validity": "unreviewed",
+    "scientific_outcome": null
+  },
+  "limitations": [
+    "No automatic capture of data/model/protocol versions, full environment, or black-box config.",
+    "Process success does not validate scientific evidence.",
+    "Logs, argv and explicitly supplied configs may contain secrets: supply non-secret inputs."
+  ]
+}

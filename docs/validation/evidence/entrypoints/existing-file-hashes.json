@@ -1,0 +1,392 @@
+{
+  ".gitignore": {
+    "before": "31078426b30cb04cddd42b0eff9eb71760dba7e7285a0f46266c2d5dba3ba270",
+    "after": "31078426b30cb04cddd42b0eff9eb71760dba7e7285a0f46266c2d5dba3ba270",
+    "changed": false
+  },
+  "README.md": {
+    "before": "26dcba91fb821876d99e5a0c98e5fae3bb3c4480cc259e03cdd33d365b3da530",
+    "after": "98875ee61447560ae5e40642d294619abdedbebefab16e919f76d1c57ce5bffe",
+    "changed": true
+  },
+  "conventions/RESEARCH_CONVENTIONS.md": {
+    "before": "88dc5672b23798cbf33d440fb243412833bde79fb172a0eff095d7fe849d6bee",
+    "after": "88dc5672b23798cbf33d440fb243412833bde79fb172a0eff095d7fe849d6bee",
+    "changed": false
+  },
+  "docs/design/CONSOLIDATION.md": {
+    "before": "f752b3880623f193f73f0d9b0a2769f10cb84718b7a90d6ff4ee463ec194184a",
+    "after": "f752b3880623f193f73f0d9b0a2769f10cb84718b7a90d6ff4ee463ec194184a",
+    "changed": false
+  },
+  "docs/design/COVERAGE.md": {
+    "before": "23f467b64b9724b51cccda061f21f5c6359e9ff9344e2fffb3ecb82c69655d40",
+    "after": "63b56fd0be62813ae22e74d30caf096ee9935fcc0c2b576bd7bfca0dadf32a2f",
+    "changed": true
+  },
+  "docs/design/DESIGN.md": {
+    "before": "38d69e1c379bdca348136bd4b1ac38f9aff25f9d4e09f6ad388edad744230a86",
+    "after": "281ad7fddf09c8b2c89d0036afdf843b266c3439d81d3ec18aef9e1a40ba35a1",
+    "changed": true
+  },
+  "docs/design/PRINCIPLES.md": {
+    "before": "65e2d22164df979803dbec875a111712b1a77abdbe4e8bc280ba03db7f9b7d5a",
+    "after": "65e2d22164df979803dbec875a111712b1a77abdbe4e8bc280ba03db7f9b7d5a",
+    "changed": false
+  },
+  "docs/design/REVIEW.md": {
+    "before": "9e8a867ce3b428ac50276b002ed0c30419c6c9330e65f10033c5a45d3d5a033c",
+    "after": "9e8a867ce3b428ac50276b002ed0c30419c6c9330e65f10033c5a45d3d5a033c",
+    "changed": false
+  },
+  "docs/design/SOURCES.md": {
+    "before": "b092c24311629d2b69d89f220a15fe605e5d5e2145d7a11ea31871e2c2f914ad",
+    "after": "7a22838db4660e770e8ffeab658945648db9df4a273cd4923090b4aa2d177c11",
+    "changed": true
+  },
+  "docs/design/specifications/01-human-interface.md": {
+    "before": "3e143c09d88a520b3254804779e49a9867a52345fe0cbfe03f6219f741562a94",
+    "after": "3e143c09d88a520b3254804779e49a9867a52345fe0cbfe03f6219f741562a94",
+    "changed": false
+  },
+  "docs/design/specifications/02-mainline-and-branches.md": {
+    "before": "e85d8c08e6bfbd435855a589b9d270af37cc152b050fe67e47f4d0c36c044b26",
+    "after": "e85d8c08e6bfbd435855a589b9d270af37cc152b050fe67e47f4d0c36c044b26",
+    "changed": false
+  },
+  "docs/design/specifications/03-research-roadmap.md": {
+    "before": "bf42826519862ad48e2b0c0658cf1b2445d154a419e59850148f52cbc5decc49",
+    "after": "bf42826519862ad48e2b0c0658cf1b2445d154a419e59850148f52cbc5decc49",
+    "changed": false
+  },
+  "docs/design/specifications/04-research-memory.md": {
+    "before": "cd94da896259d771b3db44e4d81af2df97058a8be109ccc61ad81dcbc83063e6",
+    "after": "cd94da896259d771b3db44e4d81af2df97058a8be109ccc61ad81dcbc83063e6",
+    "changed": false
+  },
+  "docs/design/specifications/05-evidence-and-experiments.md": {
+    "before": "c692cb1f0b4ec2940687f1bc663fad831375820003934d374fd4c1e7ffd0be45",
+    "after": "c692cb1f0b4ec2940687f1bc663fad831375820003934d374fd4c1e7ffd0be45",
+    "changed": false
+  },
+  "docs/design/specifications/06-agent-interface.md": {
+    "before": "93771f967749bedd177376032d97b31bb4dd558320337d3c542fe09ceb64580b",
+    "after": "93771f967749bedd177376032d97b31bb4dd558320337d3c542fe09ceb64580b",
+    "changed": false
+  },
+  "docs/design/specifications/07-autoresearch-and-hitl.md": {
+    "before": "196784fc959874c8be765f5bbfc5b4c0e19ddf6e15d6e7f8a5713d021b77809d",
+    "after": "196784fc959874c8be765f5bbfc5b4c0e19ddf6e15d6e7f8a5713d021b77809d",
+    "changed": false
+  },
+  "docs/design/specifications/08-handoff-and-resume.md": {
+    "before": "bc8194429b02148b0246c36cae1bf0e259b7a1d08ed5273f5fa2a063c53a7f9c",
+    "after": "bc8194429b02148b0246c36cae1bf0e259b7a1d08ed5273f5fa2a063c53a7f9c",
+    "changed": false
+  },
+  "docs/design/specifications/09-project-structure.md": {
+    "before": "15e5e3ecbc99471d5044729ccfd86b47c08ca803da43020aec937786233495d9",
+    "after": "15e5e3ecbc99471d5044729ccfd86b47c08ca803da43020aec937786233495d9",
+    "changed": false
+  },
+  "docs/design/specifications/10-research-kit.md": {
+    "before": "c45e4cf441e13d6eb1ee08d1b265d43605f0e479ccefd4c29407734c6b01eb92",
+    "after": "547e32efbf6b5998232adbed8c5ed401bda5b1e84dda764049daad7a101d6efe",
+    "changed": true
+  },
+  "docs/design/specifications/11-integration-and-validation.md": {
+    "before": "ea78efda1f6acddae519c1f26114da3d1ac4c8f53b66747bfc69dbd32f5fa1b1",
+    "after": "ea78efda1f6acddae519c1f26114da3d1ac4c8f53b66747bfc69dbd32f5fa1b1",
+    "changed": false
+  },
+  "docs/tool-interface.md": {
+    "before": "56401ad8d40c1dc13b62f279250d5f7a18668bf983cc195ccee3cda62cf2eb02",
+    "after": "56401ad8d40c1dc13b62f279250d5f7a18668bf983cc195ccee3cda62cf2eb02",
+    "changed": false
+  },
+  "docs/validation/acceptance-criteria.md": {
+    "before": "3db2278a57e0cb4dacc971f436e461c989c08c9ff20d23716b997a618e571c10",
+    "after": "f29d9beba6f8e1da046313410dbbaf555b0766c02549c52a3acfe2e802ce8c62",
+    "changed": true
+  },
+  "docs/validation/evidence/git-diff-check.txt": {
+    "before": "8955380dd3e8080cc72fbbdab142530c7ed27a305d269fe116201a5960ce792c",
+    "after": "8955380dd3e8080cc72fbbdab142530c7ed27a305d269fe116201a5960ce792c",
+    "changed": false
+  },
+  "docs/validation/evidence/git-diff-stat.txt": {
+    "before": "e62d502e8d60175e9f404de4181ed6aea3742dd0170908f3378fc088b6dad871",
+    "after": "e62d502e8d60175e9f404de4181ed6aea3742dd0170908f3378fc088b6dad871",
+    "changed": false
+  },
+  "docs/validation/evidence/git-status.txt": {
+    "before": "ecce4b66fe21621cab92e879b3eb92ff95fa1c6f2332ba94afd9b691690b79f0",
+    "after": "ecce4b66fe21621cab92e879b3eb92ff95fa1c6f2332ba94afd9b691690b79f0",
+    "changed": false
+  },
+  "docs/validation/evidence/i01-integrity.json": {
+    "before": "a9f52182b3151aec55f4c8a6954ba6e86aaa59b5fe7f7798eb4daacf6ccd1b3e",
+    "after": "a9f52182b3151aec55f4c8a6954ba6e86aaa59b5fe7f7798eb4daacf6ccd1b3e",
+    "changed": false
+  },
+  "docs/validation/evidence/tool-smoke/README.md": {
+    "before": "fa925ec7751074612488baecda404ad3e7ebc0082be01747a0212dbf1980d7ac",
+    "after": "fa925ec7751074612488baecda404ad3e7ebc0082be01747a0212dbf1980d7ac",
+    "changed": false
+  },
+  "docs/validation/evidence/tool-smoke/execution.json": {
+    "before": "d22f5f6d86fbd4288aa7dd5668cab83a36456156ed1b6e1f48e7939b0de8481f",
+    "after": "d22f5f6d86fbd4288aa7dd5668cab83a36456156ed1b6e1f48e7939b0de8481f",
+    "changed": false
+  },
+  "docs/validation/evidence/tool-smoke/experiments/results.csv": {
+    "before": "80c0916b002dbfcca91deebd4d7d101c173961df504cb6a108de143b97c75cdd",
+    "after": "80c0916b002dbfcca91deebd4d7d101c173961df504cb6a108de143b97c75cdd",
+    "changed": false
+  },
+  "docs/validation/evidence/tool-smoke/experiments/runs/smoke-failure/fixture.txt": {
+    "before": "a0937bcef718f341ba5e2028a84d2e375bdf4000733bb2bdfc3e8697476cf8e5",
+    "after": "a0937bcef718f341ba5e2028a84d2e375bdf4000733bb2bdfc3e8697476cf8e5",
+    "changed": false
+  },
+  "docs/validation/evidence/tool-smoke/experiments/runs/smoke-failure/input-config.snapshot": {
+    "before": "562ba218cde6a1423671e1a86b9ee25bfeead8f7eebf6aaff9f3a08e4817aec7",
+    "after": "562ba218cde6a1423671e1a86b9ee25bfeead8f7eebf6aaff9f3a08e4817aec7",
+    "changed": false
+  },
+  "docs/validation/evidence/tool-smoke/experiments/runs/smoke-failure/metrics.json": {
+    "before": "472dd08c66561feb02ac5ad120ec3fd57ef4b25c5f27a2f8b7ee80e184dfcfb9",
+    "after": "472dd08c66561feb02ac5ad120ec3fd57ef4b25c5f27a2f8b7ee80e184dfcfb9",
+    "changed": false
+  },
+  "docs/validation/evidence/tool-smoke/experiments/runs/smoke-failure/resolved-config.json": {
+    "before": "66c464fc45864426891473c7e896a49152ff2b1045ccb76fd50490c22dee4827",
+    "after": "66c464fc45864426891473c7e896a49152ff2b1045ccb76fd50490c22dee4827",
+    "changed": false
+  },
+  "docs/validation/evidence/tool-smoke/experiments/runs/smoke-failure/run.yaml": {
+    "before": "f01ce4b6e1532fab1c50874fd4e5e7fe1cfcfaa28989212f33b4f13fd80f2161",
+    "after": "f01ce4b6e1532fab1c50874fd4e5e7fe1cfcfaa28989212f33b4f13fd80f2161",
+    "changed": false
+  },
+  "docs/validation/evidence/tool-smoke/experiments/runs/smoke-failure/started.json": {
+    "before": "09cb28210581d8b1b4cd1706482680a7d052b6e96c1db3f0c221f9d863a4f97f",
+    "after": "09cb28210581d8b1b4cd1706482680a7d052b6e96c1db3f0c221f9d863a4f97f",
+    "changed": false
+  },
+  "docs/validation/evidence/tool-smoke/experiments/runs/smoke-failure/stderr.log": {
+    "before": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "changed": false
+  },
+  "docs/validation/evidence/tool-smoke/experiments/runs/smoke-failure/stdout.log": {
+    "before": "99024593fccb5c29b7cdb8d0f920df9ac3ee7c6dcc186ded71c067826c092141",
+    "after": "99024593fccb5c29b7cdb8d0f920df9ac3ee7c6dcc186ded71c067826c092141",
+    "changed": false
+  },
+  "docs/validation/evidence/tool-smoke/experiments/runs/smoke-success/fixture.txt": {
+    "before": "a0937bcef718f341ba5e2028a84d2e375bdf4000733bb2bdfc3e8697476cf8e5",
+    "after": "a0937bcef718f341ba5e2028a84d2e375bdf4000733bb2bdfc3e8697476cf8e5",
+    "changed": false
+  },
+  "docs/validation/evidence/tool-smoke/experiments/runs/smoke-success/input-config.snapshot": {
+    "before": "562ba218cde6a1423671e1a86b9ee25bfeead8f7eebf6aaff9f3a08e4817aec7",
+    "after": "562ba218cde6a1423671e1a86b9ee25bfeead8f7eebf6aaff9f3a08e4817aec7",
+    "changed": false
+  },
+  "docs/validation/evidence/tool-smoke/experiments/runs/smoke-success/metrics.json": {
+    "before": "472dd08c66561feb02ac5ad120ec3fd57ef4b25c5f27a2f8b7ee80e184dfcfb9",
+    "after": "472dd08c66561feb02ac5ad120ec3fd57ef4b25c5f27a2f8b7ee80e184dfcfb9",
+    "changed": false
+  },
+  "docs/validation/evidence/tool-smoke/experiments/runs/smoke-success/resolved-config.json": {
+    "before": "7619ce510eebc2014e6f87616dc2c694a1802b388eb3fbaf3de675eb6671c15c",
+    "after": "7619ce510eebc2014e6f87616dc2c694a1802b388eb3fbaf3de675eb6671c15c",
+    "changed": false
+  },
+  "docs/validation/evidence/tool-smoke/experiments/runs/smoke-success/run.yaml": {
+    "before": "21ba7164db61f45afeddd951adfca47b024f4a4779683ef24338755cb50a1163",
+    "after": "21ba7164db61f45afeddd951adfca47b024f4a4779683ef24338755cb50a1163",
+    "changed": false
+  },
+  "docs/validation/evidence/tool-smoke/experiments/runs/smoke-success/started.json": {
+    "before": "a2803380b3b37cd4c0bfd67e76f306e25daabd3b541c32ff9ba72b1d5036e1d4",
+    "after": "a2803380b3b37cd4c0bfd67e76f306e25daabd3b541c32ff9ba72b1d5036e1d4",
+    "changed": false
+  },
+  "docs/validation/evidence/tool-smoke/experiments/runs/smoke-success/stderr.log": {
+    "before": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "changed": false
+  },
+  "docs/validation/evidence/tool-smoke/experiments/runs/smoke-success/stdout.log": {
+    "before": "99024593fccb5c29b7cdb8d0f920df9ac3ee7c6dcc186ded71c067826c092141",
+    "after": "99024593fccb5c29b7cdb8d0f920df9ac3ee7c6dcc186ded71c067826c092141",
+    "changed": false
+  },
+  "docs/validation/evidence/unittest.log": {
+    "before": "009840a3da669bb94c1d6fdf56c953204387bb9ca61ed42386d77e933fae09c1",
+    "after": "009840a3da669bb94c1d6fdf56c953204387bb9ca61ed42386d77e933fae09c1",
+    "changed": false
+  },
+  "docs/validation/evidence/workspace-audit.json": {
+    "before": "447cbd8b35bbb6a9dc5771de67b483c8291f24e8a217052d916482b4f8677c14",
+    "after": "447cbd8b35bbb6a9dc5771de67b483c8291f24e8a217052d916482b4f8677c14",
+    "changed": false
+  },
+  "docs/validation/implementation-report.md": {
+    "before": "3fa1fa055586d63a49eaa32c5773cf995f129fb6904002bf6b6284e9ec51f21f",
+    "after": "3fa1fa055586d63a49eaa32c5773cf995f129fb6904002bf6b6284e9ec51f21f",
+    "changed": false
+  },
+  "docs/validation/validation-scenarios.md": {
+    "before": "42d44cecaec91de587e1db2d4dacb3d90145ba651ec4c906f47fea311352c807",
+    "after": "3dd142c04164410bbdaa6d940ba4c7c290f457f250392b7c1c8782189bfe2a66",
+    "changed": true
+  },
+  "examples/experimental-project/.agent/STATE.md": {
+    "before": "63a8ad1f0c8932c749b64169c153cad4b19cfa061006e076a8287d31b55d2e8f",
+    "after": "63a8ad1f0c8932c749b64169c153cad4b19cfa061006e076a8287d31b55d2e8f",
+    "changed": false
+  },
+  "examples/experimental-project/.gitignore": {
+    "before": "31078426b30cb04cddd42b0eff9eb71760dba7e7285a0f46266c2d5dba3ba270",
+    "after": "31078426b30cb04cddd42b0eff9eb71760dba7e7285a0f46266c2d5dba3ba270",
+    "changed": false
+  },
+  "examples/experimental-project/AGENTS.md": {
+    "before": "9be5d9712ea548257d7e82f98ba3974cbed3bc479c2a6f68d139b50dc9a0ed1a",
+    "after": "9be5d9712ea548257d7e82f98ba3974cbed3bc479c2a6f68d139b50dc9a0ed1a",
+    "changed": false
+  },
+  "examples/experimental-project/README.md": {
+    "before": "97dcc37a52f6f0f1398b6e9ce1edda53ac4155e887802caa9eff7e4837a8cd0e",
+    "after": "97dcc37a52f6f0f1398b6e9ce1edda53ac4155e887802caa9eff7e4837a8cd0e",
+    "changed": false
+  },
+  "examples/experimental-project/RESEARCH.md": {
+    "before": "4bccc4a36400eaed4ad2ff5a12befac72a43ee760845cf9529ea55e526bf7772",
+    "after": "4bccc4a36400eaed4ad2ff5a12befac72a43ee760845cf9529ea55e526bf7772",
+    "changed": false
+  },
+  "examples/experimental-project/configs/evaluation.json": {
+    "before": "562ba218cde6a1423671e1a86b9ee25bfeead8f7eebf6aaff9f3a08e4817aec7",
+    "after": "562ba218cde6a1423671e1a86b9ee25bfeead8f7eebf6aaff9f3a08e4817aec7",
+    "changed": false
+  },
+  "examples/experimental-project/research/HISTORY.md": {
+    "before": "819a06673348a261430ce66e23958d98b0d92d895b512e32497378bd433c80d8",
+    "after": "819a06673348a261430ce66e23958d98b0d92d895b512e32497378bd433c80d8",
+    "changed": false
+  },
+  "examples/experimental-project/research/notes/complementarity.md": {
+    "before": "8d00fa523acb97120c1f39d8f858e07f819a17e76fdd581f7940b89de22f6bb7",
+    "after": "8d00fa523acb97120c1f39d8f858e07f819a17e76fdd581f7940b89de22f6bb7",
+    "changed": false
+  },
+  "examples/experimental-project/research/notes/fictional-observations.json": {
+    "before": "28de9198135feb688b716c6a5c6d15bccea6037f3b26fbc1be4fdfa79686d74c",
+    "after": "28de9198135feb688b716c6a5c6d15bccea6037f3b26fbc1be4fdfa79686d74c",
+    "changed": false
+  },
+  "examples/experimental-project/research/tracks/T02-state-coverage.md": {
+    "before": "e0c004ce08ff516a100287522e762b6e536d971228e08c9325f44da4c7bff5cb",
+    "after": "e0c004ce08ff516a100287522e762b6e536d971228e08c9325f44da4c7bff5cb",
+    "changed": false
+  },
+  "examples/experimental-project/scripts/toy_experiment.py": {
+    "before": "f0ad3db51d52ea64b3443a8a515b5f8736edf3a767b05fdef78c1aa9c02a1498",
+    "after": "f0ad3db51d52ea64b3443a8a515b5f8736edf3a767b05fdef78c1aa9c02a1498",
+    "changed": false
+  },
+  "examples/minimal-project/.gitignore": {
+    "before": "31078426b30cb04cddd42b0eff9eb71760dba7e7285a0f46266c2d5dba3ba270",
+    "after": "31078426b30cb04cddd42b0eff9eb71760dba7e7285a0f46266c2d5dba3ba270",
+    "changed": false
+  },
+  "examples/minimal-project/AGENTS.md": {
+    "before": "01acc0ea3f06a7c35db6af1ef506be9110a895eb3bab4d949d48b848f0522036",
+    "after": "01acc0ea3f06a7c35db6af1ef506be9110a895eb3bab4d949d48b848f0522036",
+    "changed": false
+  },
+  "examples/minimal-project/README.md": {
+    "before": "8a3218da7522560d57caac79b025b4b471338d9d9bf56a489251d7b2127f34f3",
+    "after": "8a3218da7522560d57caac79b025b4b471338d9d9bf56a489251d7b2127f34f3",
+    "changed": false
+  },
+  "examples/minimal-project/RESEARCH.md": {
+    "before": "3925a04a79e1b8eea93f892b90d6dade4b21d4480586e07bb27819856ac97bd2",
+    "after": "3925a04a79e1b8eea93f892b90d6dade4b21d4480586e07bb27819856ac97bd2",
+    "changed": false
+  },
+  "templates/.gitignore": {
+    "before": "31078426b30cb04cddd42b0eff9eb71760dba7e7285a0f46266c2d5dba3ba270",
+    "after": "31078426b30cb04cddd42b0eff9eb71760dba7e7285a0f46266c2d5dba3ba270",
+    "changed": false
+  },
+  "templates/AGENTS.md": {
+    "before": "de47c2eb15a7b89b25588dd02b79706ea822d04b1f18a8b8c1889e8208b35f17",
+    "after": "de47c2eb15a7b89b25588dd02b79706ea822d04b1f18a8b8c1889e8208b35f17",
+    "changed": false
+  },
+  "templates/README.md": {
+    "before": "a5b23b4ab6a8e2d932a1eacb9487fb5e0336caa2e2d2609cbbb18ad35bc699eb",
+    "after": "a5b23b4ab6a8e2d932a1eacb9487fb5e0336caa2e2d2609cbbb18ad35bc699eb",
+    "changed": false
+  },
+  "templates/RESEARCH.md": {
+    "before": "013c26e170a935bfdc9af14c760030edc48dd56791b928ba160ea635d372ea8b",
+    "after": "013c26e170a935bfdc9af14c760030edc48dd56791b928ba160ea635d372ea8b",
+    "changed": false
+  },
+  "templates/STATE.md": {
+    "before": "2542d646d71e40176a965b75435ea4cdf4c34c7f07b26d779c81ec5296193496",
+    "after": "2542d646d71e40176a965b75435ea4cdf4c34c7f07b26d779c81ec5296193496",
+    "changed": false
+  },
+  "templates/run.yaml": {
+    "before": "5c2541616380440ab3e73c60e04d2bb0f53ea6f2c6939ce49b1b69a6fc56eb3b",
+    "after": "5c2541616380440ab3e73c60e04d2bb0f53ea6f2c6939ce49b1b69a6fc56eb3b",
+    "changed": false
+  },
+  "tests/__pycache__/test_collect_results.cpython-315.pyc": {
+    "before": "fbbd1b4b9b8a48baaa47a23ef6b73eab7436484e9050c0d82a0fd9af5528c7f0",
+    "after": "fbbd1b4b9b8a48baaa47a23ef6b73eab7436484e9050c0d82a0fd9af5528c7f0",
+    "changed": false
+  },
+  "tests/__pycache__/test_integration.cpython-315.pyc": {
+    "before": "10d6b2a4d6eca0142be6903711370f0ca350948c530efbd14fdcb417e5358a37",
+    "after": "10d6b2a4d6eca0142be6903711370f0ca350948c530efbd14fdcb417e5358a37",
+    "changed": false
+  },
+  "tests/__pycache__/test_record_run.cpython-315.pyc": {
+    "before": "4f21c411d680c0d998bc4c71bbc11c5393f5a16a6f3c8d3eb760dfd238e8cb19",
+    "after": "4f21c411d680c0d998bc4c71bbc11c5393f5a16a6f3c8d3eb760dfd238e8cb19",
+    "changed": false
+  },
+  "tests/test_collect_results.py": {
+    "before": "4395889f61d6ee60a743409a91b5015c0146ac701d44597ce3d7c6c352dc94e5",
+    "after": "4395889f61d6ee60a743409a91b5015c0146ac701d44597ce3d7c6c352dc94e5",
+    "changed": false
+  },
+  "tests/test_integration.py": {
+    "before": "85c6892bcea3fa67c53e37281028e5f2cd9a2d26543e3ffa12307f72d1920eeb",
+    "after": "85c6892bcea3fa67c53e37281028e5f2cd9a2d26543e3ffa12307f72d1920eeb",
+    "changed": false
+  },
+  "tests/test_record_run.py": {
+    "before": "16ccce8439e533422275a30138c18dc2a166c30069e8ab6ad2f5e820b7c65540",
+    "after": "16ccce8439e533422275a30138c18dc2a166c30069e8ab6ad2f5e820b7c65540",
+    "changed": false
+  },
+  "tools/collect_results.py": {
+    "before": "b83d2e6c6051d2e05c1495ba375794060a2295bb2e4867c7ccee267c9253b99e",
+    "after": "b83d2e6c6051d2e05c1495ba375794060a2295bb2e4867c7ccee267c9253b99e",
+    "changed": false
+  },
+  "tools/record_run.py": {
+    "before": "819a2f5f5db21869faa2716c0374502cbdbacb5a4236a471be56ccd516ef4c4d",
+    "after": "819a2f5f5db21869faa2716c0374502cbdbacb5a4236a471be56ccd516ef4c4d",
+    "changed": false
+  }
+}

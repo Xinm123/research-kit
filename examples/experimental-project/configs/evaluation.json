@@ -1,0 +1,20 @@
+{
+  "data_kind": "fictional_plan_not_executed",
+  "protocol": "v1-proposed",
+  "token_budget": 2048,
+  "model_revision": null,
+  "dataset_revision": null,
+  "controls": [
+    "relevance-only",
+    "state-coverage",
+    "extra-call-no-state"
+  ],
+  "formal_metrics": [
+    "necessary_fact_recall",
+    "task_correctness",
+    "total_tokens"
+  ],
+  "limitations": [
+    "Not a resolved config; no actual model or dataset selected."
+  ]
+}

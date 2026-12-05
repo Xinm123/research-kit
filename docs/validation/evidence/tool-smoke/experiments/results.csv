@@ -1,0 +1,3 @@
+source,run_id,status,exit_code,started_at,ended_at,evidence_validity,git_revision,git_dirty,issues,metric:fixture_count,metric:fixture_sum
+/redacted/project/experiments/runs/smoke-failure/run.yaml,smoke-failure,failed,7,2026-12-04T05:05:04.468067+00:00,2026-12-04T05:05:04.494672+00:00,unreviewed,,,,3,6
+/redacted/project/experiments/runs/smoke-success/run.yaml,smoke-success,succeeded,0,2026-12-04T05:05:04.377607+00:00,2026-12-04T05:05:04.419775+00:00,unreviewed,,,,3,6

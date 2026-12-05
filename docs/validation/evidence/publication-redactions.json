@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-05",
+  "kind": "publication_redaction_manifest",
+  "scope": "Private machine paths and conversation identifiers removed; explanatory notices added. Original hashes in historical records remain historical, not current checksums.",
+  "files": [
+    {
+      "path": "docs/design/SOURCES.md",
+      "original_sha256": "7a22838db4660e770e8ffeab658945648db9df4a273cd4923090b4aa2d177c11",
+      "public_sha256": "faaa482b5bd8d52762142f8675732dc5a778d76da5d8ab6662c991b87434e948"
+    },
+    {
+      "path": "docs/validation/entrypoints-integration-report.md",
+      "original_sha256": "983778122a6ff120fe03ad97e12e5618c384e184f629eda67e05c2aacff0bd96",
+      "public_sha256": "da5ec7df8fbac7d9b52303031979bb06426728e7882ae1e525573d50dc00c634"
+    },
+    {
+      "path": "docs/validation/evidence/entrypoints/static-checks.json",
+      "original_sha256": "c1668208d3f84de3e23e28ef8e8861f172d930ceabc4d3a8d8c0a8e31112c5fc",
+      "public_sha256": "0f705ec566da92a42457e69d9e702ed241ff599891a4da3b88d12fe46799be51"
+    },
+    {
+      "path": "docs/validation/evidence/tool-smoke/README.md",
+      "original_sha256": "fa925ec7751074612488baecda404ad3e7ebc0082be01747a0212dbf1980d7ac",
+      "public_sha256": "78869d2a39f3ab625e22b44e8a2ba83488936ea13de25c9aaae0da3deacb8bb3"
+    },
+    {
+      "path": "docs/validation/evidence/tool-smoke/execution.json",
+      "original_sha256": "d22f5f6d86fbd4288aa7dd5668cab83a36456156ed1b6e1f48e7939b0de8481f",
+      "public_sha256": "9361ae8b2df3b843408b6a28bb34bf47779a872339daf2840f298ed2c4b9c4e2"
+    },
+    {
+      "path": "docs/validation/evidence/tool-smoke/experiments/results.csv",
+      "original_sha256": "80c0916b002dbfcca91deebd4d7d101c173961df504cb6a108de143b97c75cdd",
+      "public_sha256": "780627cca4660d9bb3fd72bb161816d5157f418ccb70943af88bfd4b0b750188"
+    },
+    {
+      "path": "docs/validation/evidence/tool-smoke/experiments/runs/smoke-failure/run.yaml",
+      "original_sha256": "f01ce4b6e1532fab1c50874fd4e5e7fe1cfcfaa28989212f33b4f13fd80f2161",
+      "public_sha256": "388408cb0b9358e043056aabb9271e9489446209295ca9aef37f1d1a5d02ea9c"
+    },
+    {
+      "path": "docs/validation/evidence/tool-smoke/experiments/runs/smoke-failure/started.json",
+      "original_sha256": "09cb28210581d8b1b4cd1706482680a7d052b6e96c1db3f0c221f9d863a4f97f",
+      "public_sha256": "d15bee1608f11809a1ed6967bbe1f82418221513472292eeb5176575e58f475f"
+    },
+    {
+      "path": "docs/validation/evidence/tool-smoke/experiments/runs/smoke-success/run.yaml",
+      "original_sha256": "21ba7164db61f45afeddd951adfca47b024f4a4779683ef24338755cb50a1163",
+      "public_sha256": "7905b89516f35d4946aa4b941f582794b864305d61ef3a8d05f2550299612e1f"
+    },
+    {
+      "path": "docs/validation/evidence/tool-smoke/experiments/runs/smoke-success/started.json",
+      "original_sha256": "a2803380b3b37cd4c0bfd67e76f306e25daabd3b541c32ff9ba72b1d5036e1d4",
+      "public_sha256": "9ba4021669f6032b37866e1f13f824579ccf6aa67724b0295a9c44ce016b67fc"
+    },
+    {
+      "path": "docs/validation/implementation-report.md",
+      "original_sha256": "3fa1fa055586d63a49eaa32c5773cf995f129fb6904002bf6b6284e9ec51f21f",
+      "public_sha256": "9e248282700e4353b00bbe4acaf94d8da964e1626b0136a1e94324cfbcdbac2b"
+    }
+  ]
+}
