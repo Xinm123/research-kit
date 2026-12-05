@@ -89,7 +89,9 @@ class IntegrationTests(unittest.TestCase):
             after=subprocess.run([sys.executable,str(target)],capture_output=True,check=True).stdout
             self.assertEqual(original,target.read_bytes())
             self.assertEqual(before,after)
-            self.assertEqual(after,b'6\n')
+            # print() uses the platform line ending; before/after bytes must
+            # still match exactly, as checked above.
+            self.assertIn(after, (b'6\n', b'6\r\n'))
             # Check reversibility within this explicitly authorized fixture.
             target.rename(script)
             self.assertEqual(original,script.read_bytes())

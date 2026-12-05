@@ -11,7 +11,7 @@
 
 本机 macOS arm64 / Python 3.15.0：`python3 -m unittest discover -s tests -v`，24 tests 全部通过，耗时 9.012 秒。新增测试使用临时目录和受控工作进程，检查退出状态、工作进程心跳停止、诊断和原记录不变。
 
-README 已聚焦入门与边界，I01 交付说明移入归档；历史公开材料已脱敏并标注 hash 语义。增加 MIT 许可证及标准库测试 CI，矩阵为 Linux Python 3.10/3.14、macOS Python 3.14、Windows Python 3.14。CI 尚未在远程执行，不宣称跨平台检查已通过；POSIX 信号用例在 Windows 跳过。
+README 已聚焦入门与边界，I01 交付说明移入归档；历史公开材料已脱敏并标注 hash 语义。增加 MIT 许可证及标准库测试 CI，矩阵为 Linux Python 3.10/3.14、macOS Python 3.14、Windows Python 3.14。本地准备完成时 CI 尚未在远程执行；发布后的结果以仓库 Actions 中对应提交的工作流为准。POSIX 信号用例在 Windows 跳过。
 
 静态检查：314 处相对链接（含 103 处锚点）均可定位；JSON/Run 模板可解析；11 份公开处理文件的副本 hash 及历史 smoke 的相对产物 hash 均匹配。已扫描当前公开文件，未发现本机用户目录、私人聊天链接或明显凭据模式。Git 属性保留历史证据原有换行字节，避免跨平台检出改变 hash。
 
